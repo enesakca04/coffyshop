@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "127313159638",
+    "project_id": "coffyshop-34cc9",
+    "storage_bucket": "coffyshop-34cc9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127313159638:android:7c2949f9614ef102077077",
+        "android_client_info": {
+          "package_name": "com.enesakca.coffyshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw2lKU6A-ImOfEtO4IH795n7ppgZD1NZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
